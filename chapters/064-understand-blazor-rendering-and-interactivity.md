@@ -61,6 +61,59 @@ JavaScript interop can access browser APIs that are not directly represented by 
 
 Keep interop boundaries small and avoid returning large data sets across them. Use the correct render mode and server or client service for the operation.
 
+## Worked examples: static and interactive components
+
+A component without an interactive render mode can render HTML on the server without wiring browser events. This is suitable for content that does not need a live event handler:
+
+~~~razor
+@page "/status"
+
+<h1>Service status</h1>
+<p>The public status summary is available.</p>
+~~~
+
+A small counter needs event handling. Register Interactive Server services and endpoints in the app setup, then opt this component into that mode:
+
+~~~razor
+@rendermode InteractiveServer
+
+<p>Clicks: @clicks</p>
+<button @onclick="AddClick">Add one</button>
+
+@code {
+    private int clicks;
+
+    private void AddClick()
+    {
+        clicks++;
+    }
+}
+~~~
+
+The click handler runs on the server through the interactive connection. If the connection is unavailable, the button cannot update the value until interactivity is restored.
+
+A component configured for Interactive WebAssembly runs its event code in the browser after the client runtime starts:
+
+~~~razor
+@rendermode InteractiveWebAssembly
+
+<p>Browser-side counter: @clicks</p>
+<button @onclick="() => clicks++">Add one</button>
+
+@code {
+    private int clicks;
+}
+~~~
+
+The app must register the WebAssembly render mode and include the client-side project setup. Do not place credentials or trusted authorization decisions in this component, because browser-delivered code is visible to the user.
+
+Interactive Auto can be selected when the app is configured for both supported interactive modes:
+
+~~~razor
+@rendermode InteractiveAuto
+~~~
+
+Auto is a hosting choice, not a guarantee that component state or server-only services move transparently between environments. Keep shared behavior behind a server API or a service available to the selected mode, and test the initial visit and a later visit separately.
 ## Test render modes
 
 Test each configured mode for:
