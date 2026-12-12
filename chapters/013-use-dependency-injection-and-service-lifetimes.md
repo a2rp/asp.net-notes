@@ -243,3 +243,7 @@ The handler depends on the interface, not the concrete class. ASP.NET Core resol
 - Transient, scoped, and singleton lifetimes have different sharing rules.
 - Keep singleton services thread-safe and free of scoped dependencies.
 - Prefer constructor or endpoint-parameter injection over hidden service lookups.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
