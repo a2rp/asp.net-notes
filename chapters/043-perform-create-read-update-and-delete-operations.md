@@ -223,3 +223,7 @@ The endpoint should validate input into a 400 response rather than expose the `A
 - Return DTOs, not persistence entities.
 - Use transactions for related database writes and handle concurrency deliberately.
 - Translate expected data outcomes to clear HTTP statuses.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
