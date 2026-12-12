@@ -203,3 +203,7 @@ The test fixture must configure an isolated database and register the applicatio
 - Isolate database state and avoid production credentials or external dependencies.
 - Use a relational test provider when SQL and constraints matter.
 - Assert status, headers, response data, authorization, and persistence behavior.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
