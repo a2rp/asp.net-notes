@@ -189,3 +189,7 @@ record NoteResponse(int Id, string Title, string Body);
 - Keep request and response DTOs separate from database entities.
 - Validate filters and page sizes, and document stable response shapes.
 - Make compatibility and error consistency part of the API contract.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
