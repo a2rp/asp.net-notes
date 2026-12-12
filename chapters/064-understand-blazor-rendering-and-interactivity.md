@@ -187,3 +187,7 @@ A public article page is mostly read-only but includes a live bookmark button fo
 - Prerendering can run initialization more than once, so avoid side effects there.
 - Keep secrets and durable business rules on the server.
 - Test each render mode, including disconnects and browser reloads.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
