@@ -205,3 +205,7 @@ In a production app, also authorize who may publish updates, persist important p
 - Validate and authorize every hub action, especially group membership and publishing.
 - Handle reconnects, persistence, and missed messages deliberately.
 - Configure scale-out for multi-instance deployments.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
