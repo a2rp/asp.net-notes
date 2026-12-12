@@ -259,3 +259,7 @@ record TaskItem(int Id, string Title, bool IsComplete);
 - Route groups organize features and apply shared metadata.
 - Keep handlers short by delegating application behavior to services.
 - Validate input explicitly and return results with accurate statuses.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
