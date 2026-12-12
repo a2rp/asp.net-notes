@@ -209,3 +209,7 @@ Build an interactive component that tracks completed pages, prevents negative co
 - Keep secrets and authoritative business decisions on the server.
 - Use lifecycle methods for parameter-dependent loading and handle async failures.
 - Persist important state outside a component when it must survive reloads.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
