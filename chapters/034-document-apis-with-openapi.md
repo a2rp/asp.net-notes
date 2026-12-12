@@ -191,3 +191,7 @@ Add the OpenAPI package if the project template does not include it. The generat
 - A documentation UI is separate from the OpenAPI document.
 - Keep response metadata accurate, schemas intentional, and examples safe.
 - Documentation does not replace authentication, authorization, or endpoint tests.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
