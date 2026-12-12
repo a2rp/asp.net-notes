@@ -154,3 +154,7 @@ app.MapGet("/courses", async (
 - Project, paginate, and avoid tracking read-only query results.
 - Cache only with clear freshness and security rules.
 - Re-measure after each change and retain the simpler design when results are equal.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
