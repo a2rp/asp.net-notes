@@ -255,3 +255,7 @@ record CreateProfileRequest(string? DisplayName, int Age);
 - Controller APIs with `[ApiController]` automatically return validation errors for invalid model state.
 - Minimal API validation must be configured for the chosen framework version or performed explicitly.
 - Never use input binding as a substitute for authorization.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
