@@ -219,3 +219,7 @@ A request to the local site root selects `index.html`, and the browser then requ
 - Static assets are different from generated HTML and API data.
 - Never rely on hiding a URL to protect a file.
 - Debug missing assets by checking path, status, content type, and caching.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
