@@ -160,3 +160,7 @@ Score one point for each quiz and short-answer item you can explain. Review the 
 - Authenticate callers and authorize access to each protected resource.
 - Use async data access, tests, migrations, and safe deployment configuration.
 - Explain why each fix works, then prove it with a focused test.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
