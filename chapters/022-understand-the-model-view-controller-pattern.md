@@ -220,3 +220,7 @@ else
 - Conventional routing maps controller, action, and optional id segments.
 - View models describe exactly what a screen needs.
 - Choose MVC or Razor Pages based on how the app's requests and screens are organized.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
