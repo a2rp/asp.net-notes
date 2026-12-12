@@ -149,3 +149,7 @@ For local development, set `DataProtection:KeyPath` to a private writable direct
 - Data Protection secures framework payloads using keys and purpose isolation.
 - Persist and protect a compatible key ring for multi-instance deployments.
 - Rotate exposed secrets and do not confuse encoding, encryption, and password hashing.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
