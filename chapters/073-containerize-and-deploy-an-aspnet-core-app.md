@@ -95,3 +95,7 @@ docker run --rm -p 5000:8080 `
 - Run as a non-root user and provide secrets at runtime.
 - Store durable data outside the container's writable layer.
 - Test and promote an immutable image through environments.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
