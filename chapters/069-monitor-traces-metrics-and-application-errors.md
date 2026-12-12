@@ -152,3 +152,7 @@ public sealed record RegisterAccount(string Email, string Password);
 - Use low-cardinality, non-sensitive metric dimensions.
 - Connect events with request or trace identifiers.
 - Keep diagnostic details private and public errors minimal.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
