@@ -216,3 +216,7 @@ record TaskItem(int Id, string Title, bool IsComplete);
 - Headers describe metadata and bodies carry optional data.
 - Validate all client input and do not expose private server errors.
 - Use clear statuses such as 201, 204, 400, 401, 403, and 404 where they fit.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
