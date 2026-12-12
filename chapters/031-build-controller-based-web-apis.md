@@ -257,3 +257,7 @@ The static dictionary is a small demonstration only. Use a service and persisten
 - Use DTOs for requests and responses, and return accurate status codes.
 - Use injected services for persistence and business operations.
 - Document all expected success and failure responses.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
