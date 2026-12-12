@@ -111,3 +111,7 @@ Checklist:
 - Self-contained output includes the runtime and is platform-specific.
 - Single-file, trimming, and ahead-of-time options have tradeoffs.
 - Keep secrets outside the artifact and test the published application.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
