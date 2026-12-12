@@ -205,3 +205,7 @@ In a full implementation, define a domain result or validator rather than lettin
 - Keep request, domain, persistence, and response models distinct when their purposes differ.
 - Register dependencies with lifetimes that match their state and dependencies.
 - Add abstractions and projects when they clarify a real boundary.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
