@@ -194,3 +194,7 @@ The environment service is provided by the ASP.NET Core host. The response conta
 - Kestrel accepts HTTP requests for ASP.NET Core applications.
 - Build output is generated and should not be edited by hand.
 - Diagnose SDK, runtime, dependency, configuration, and port errors separately.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
