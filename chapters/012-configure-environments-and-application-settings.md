@@ -261,3 +261,7 @@ If the section is not present, the class property keeps its default. If it is pr
 - Later providers can override earlier values for the same key.
 - Use environment-specific settings for environment differences and secret stores for secrets.
 - Bind related settings to options classes and validate required values early.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
