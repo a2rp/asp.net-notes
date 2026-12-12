@@ -201,3 +201,7 @@ Register an `IExportService` implementation with dependency injection. Add a tes
 - Partition by a trustworthy identity when callers need independent quotas.
 - Account for proxies, multiple instances, and endpoint cost.
 - Monitor rejections and tune limits so they protect the service without blocking normal use.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
