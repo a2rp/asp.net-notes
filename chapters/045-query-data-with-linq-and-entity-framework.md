@@ -225,3 +225,7 @@ The query remains an `IQueryable<Course>` until `ToListAsync`, so the database c
 - Choose terminal operators that match the expected number of results.
 - Use tracking for edits and no-tracking for reads.
 - Watch for N+1 queries, large results, and provider-specific behavior.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
