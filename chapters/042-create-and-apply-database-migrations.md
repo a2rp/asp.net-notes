@@ -165,3 +165,7 @@ If existing rows are present, a new required column may need a safe backfill or 
 - Use scripts or controlled release steps for production changes.
 - Do not rewrite migrations that have already been deployed; add a corrective migration.
 - Plan data preservation, rollback, and compatibility for risky changes.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
