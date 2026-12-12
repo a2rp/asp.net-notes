@@ -224,3 +224,7 @@ The timer includes the downstream pipeline and endpoint work. The header is not 
 - Registration order matters, and short-circuiting prevents later components from running.
 - Authentication and authorization have different jobs and must be ordered correctly.
 - Keep middleware focused on shared concerns and protect private files explicitly.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
