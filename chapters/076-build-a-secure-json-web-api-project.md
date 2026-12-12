@@ -182,3 +182,7 @@ public async Task<ActionResult<NoteResponse>> GetOne(int id, CancellationToken t
 - Authenticate and authorize every protected operation.
 - Return stable status codes and safe error details.
 - Test both allowed and denied access paths.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
