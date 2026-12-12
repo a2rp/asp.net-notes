@@ -172,3 +172,7 @@ For a real deployment behind a proxy, configure trusted forwarded headers before
 - Configure security headers and CSP to match the actual application.
 - Trust forwarded headers only from configured proxies.
 - Test HTTPS, cookies, proxy behavior, and headers in the deployed environment.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
