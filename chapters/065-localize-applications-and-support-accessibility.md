@@ -189,3 +189,7 @@ Add translated resource entries for `PageTitle`, `Ready`, and `NotReady`, and se
 - Set document language and use semantic HTML.
 - Make keyboard, forms, errors, focus, contrast, and motion accessible.
 - Combine automated checks with keyboard and assistive-technology testing.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
