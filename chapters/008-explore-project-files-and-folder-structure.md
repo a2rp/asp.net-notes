@@ -206,3 +206,7 @@ The middleware maps the public web root to the site's URL space, so the file can
 - Configuration files and launch settings have different purposes.
 - wwwroot contains public static assets, while bin and obj contain generated build files.
 - Organize folders around real responsibilities and the selected app style.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
