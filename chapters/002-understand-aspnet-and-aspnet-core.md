@@ -184,3 +184,7 @@ The optional route parameter allows the fallback to run when no name is present.
 - Current .NET, its SDK, and runtime are related but distinct parts of the platform.
 - ASP.NET Core supports APIs, server-rendered pages, interactive components, and real-time features.
 - Choose a project style for the use case and verify project compatibility before adapting code.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
