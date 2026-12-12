@@ -268,3 +268,7 @@ else
 - Use strongly typed models and route tag helpers.
 - Prepare data before rendering instead of querying from a view.
 - Preserve Razor's normal HTML encoding for untrusted values.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
