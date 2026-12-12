@@ -168,3 +168,7 @@ record BookV2(int Id, string Title, string Author);
 - Keep version-specific DTO mapping at the HTTP boundary and share business logic.
 - Publish migration and retirement plans for old versions.
 - Test each supported version's routes, responses, and behavior.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
