@@ -181,3 +181,7 @@ The response JSON uses camel-case property names and renders the state as a stri
 - Use DTOs to control public fields and avoid exposing persistence entities.
 - Configure serializer behavior intentionally and consistently.
 - Treat changes to names, types, dates, and enum values as contract changes.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
