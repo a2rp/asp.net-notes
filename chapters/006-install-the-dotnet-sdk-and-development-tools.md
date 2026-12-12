@@ -152,3 +152,7 @@ The development endpoint is not mapped in other environments. This reduces accid
 - Use CLI commands alongside an IDE.
 - Separate build failures from startup and runtime failures.
 - Keep development-only diagnostic endpoints out of production.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
