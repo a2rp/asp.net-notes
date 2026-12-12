@@ -240,3 +240,7 @@ Register the filter as a scoped service and add it to MVC options with `options.
 - Use authorization services for access checks and exception middleware for application-wide failures.
 - Register dependency-using filters through dependency injection.
 - Keep filters and conventions narrow, explicit, and testable.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
