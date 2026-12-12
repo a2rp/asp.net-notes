@@ -138,3 +138,7 @@ Use this glossary when a term in the course feels unfamiliar. Each definition is
 - DTOs define data boundaries; entities represent persisted data.
 - Logs, metrics, and traces provide complementary operational evidence.
 - Deployment and hosting terms describe where and how the app runs.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
