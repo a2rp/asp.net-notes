@@ -206,3 +206,7 @@ The file input uses `enctype="multipart/form-data"`. The configured directory mu
 - Store with generated names in private, non-executable storage.
 - Authorize downloads and serve private files through controlled endpoints.
 - Plan scanning, cleanup, retention, backups, and partial failure handling.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
