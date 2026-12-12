@@ -242,3 +242,7 @@ Enable the helper's assembly in `_ViewImports.cshtml` and use `<availability is-
 - Use route helpers rather than copying URL strings throughout views.
 - Use form helpers with server validation and antiforgery checks.
 - Keep custom tag helpers focused on markup transformation.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
