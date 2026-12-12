@@ -248,3 +248,7 @@ The application should also validate that `SeatLimit` is positive before saving.
 - Tracking supports updates; no-tracking queries suit read-only work.
 - Context instances are scoped and not thread-safe.
 - Database constraints protect important rules under concurrent requests.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
