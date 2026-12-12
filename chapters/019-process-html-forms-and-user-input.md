@@ -232,3 +232,7 @@ The corresponding form begins with `<form method="post">`, contains `asp-for="In
 - Validate on the server even when the browser also validates.
 - Keep antiforgery protection enabled for browser form posts.
 - Treat file uploads and rendered user text as untrusted input.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
