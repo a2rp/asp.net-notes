@@ -151,3 +151,7 @@ Set `Cors:FrontendOrigins` to the exact trusted origins in each environment. Add
 - Allow exact trusted origins, methods, and headers.
 - Credentialed requests require explicit origins and careful cookie settings.
 - Diagnose the origin, preflight request, headers, and middleware order.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
