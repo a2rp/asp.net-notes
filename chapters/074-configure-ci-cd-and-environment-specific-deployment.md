@@ -128,3 +128,7 @@ verify health and monitor logs
 - Protect secrets and limit deployment permissions.
 - Test one artifact in staging, then promote that same artifact.
 - Plan schema changes and rollback separately from application code.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
