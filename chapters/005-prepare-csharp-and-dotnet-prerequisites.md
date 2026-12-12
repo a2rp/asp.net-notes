@@ -281,3 +281,7 @@ The class assigns IDs, trims titles, returns a new array snapshot, and reports w
 - Collections hold groups of values; nullable types represent missing values.
 - Exceptions should be handled deliberately, not silently ignored.
 - Async and await are important for I/O-bound web operations.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
