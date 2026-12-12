@@ -245,3 +245,7 @@ For a database-backed endpoint, perform filtering, ordering, projection, and pag
 - Use an allowlist of sort keys and deterministic ordering.
 - Choose offset or cursor pagination based on dataset size and change patterns.
 - Apply authorization before returning a page of records.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
