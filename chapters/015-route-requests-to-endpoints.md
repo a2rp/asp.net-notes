@@ -220,3 +220,7 @@ The list is in memory and is only for practice. A production app should read fro
 - Constraints help match input shape but do not replace business validation.
 - Route groups organize related endpoints.
 - Return clear status codes for invalid input and missing data.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
