@@ -170,3 +170,7 @@ Render the bio in the view with normal Razor syntax, such as `<p>@Model.Bio</p>`
 - Keep Razor's normal output encoding and use safe DOM APIs such as `textContent`.
 - Validation, output encoding, CSP, authorization, and antiforgery controls address different layers.
 - Test the actual forms and output contexts used by the application.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
