@@ -191,3 +191,7 @@ The environment is supplied by the host through dependency injection. The respon
 - The host manages shared services, the server, and app lifetime.
 - Top-level statements are a concise way to write the program entry point.
 - Keep startup order understandable and avoid disclosing internal settings.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
