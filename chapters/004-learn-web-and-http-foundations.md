@@ -202,3 +202,7 @@ The response contains `Total` equal to 42. The checked expression detects intege
 - Headers describe message metadata, while a body carries submitted or returned content.
 - Status codes distinguish success, invalid input, missing resources, permission failures, and unexpected errors.
 - HTTP is stateless unless the application adds a state mechanism.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
