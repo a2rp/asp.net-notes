@@ -209,3 +209,7 @@ app.Run();
 - Keep public error messages safe and useful, and log details on the server.
 - Place exception middleware before the components it needs to protect.
 - Avoid logging secrets and avoid exposing stack traces in production.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
