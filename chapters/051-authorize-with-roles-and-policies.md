@@ -227,3 +227,7 @@ An endpoint loads the course, calls `IAuthorizationService.AuthorizeAsync(User, 
 - Trust roles and claims only when they come from a validated identity source.
 - Test unauthorized as well as authorized cases through the full HTTP pipeline.
 - Do not expose protected data before completing authorization.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
