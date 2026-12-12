@@ -311,3 +311,7 @@ public sealed class ReadingListModel : PageModel
 - Use binding, model-state validation, tag helpers, and antiforgery protection for forms.
 - Use injected services for shared application operations.
 - Redirect after successful state-changing posts when appropriate.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
