@@ -150,3 +150,7 @@ Try `/`, `/status`, `/greet/Asha`, and `/greet`. The last route uses the optiona
 - Endpoints are matched by HTTP method and path.
 - Test the actual local address and check status codes and response bodies.
 - Build, routing, and server errors are different problems with different clues.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
