@@ -208,3 +208,7 @@ The caller must check `result.Succeeded` and present safe errors. A production r
 - Configure EF Core storage, migrations, password policy, lockout, and confirmation deliberately.
 - Authentication identifies users; authorization limits access to actions and data.
 - Protect credentials, tokens, cookies, recovery flows, and account endpoints.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
