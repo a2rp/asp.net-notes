@@ -186,3 +186,7 @@ For this scenario, EF Core is a reasonable starting point because the app has re
 - SQL tools provide control but still require parameterized queries and careful resource handling.
 - Keep contexts scoped, calls asynchronous, and transactions short.
 - Test with a strategy that verifies the database behavior the application depends on.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
