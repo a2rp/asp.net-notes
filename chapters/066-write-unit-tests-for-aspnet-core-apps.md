@@ -233,3 +233,7 @@ Run `dotnet test` and confirm all cases pass. The test checks the observable rul
 - Test success, failure, and boundary behavior.
 - Await asynchronous methods and keep tests independent.
 - Use integration tests for routing, middleware, database providers, and deployment behavior.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
