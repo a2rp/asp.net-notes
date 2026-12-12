@@ -158,3 +158,7 @@ Set the authority and audience through protected configuration for the chosen id
 - Use access tokens for APIs and identity tokens for sign-in clients.
 - Apply authorization policies after validating the token.
 - Never create ad hoc unsigned tokens or log complete credentials.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
