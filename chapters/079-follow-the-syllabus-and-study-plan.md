@@ -118,3 +118,7 @@ At the end of each week, demonstrate the checkpoint from that stage without read
 - Attempt questions before reading their solutions.
 - Measure, test, and document the behavior of a capstone.
 - Adjust the schedule to your pace while keeping security and deployment practice.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
