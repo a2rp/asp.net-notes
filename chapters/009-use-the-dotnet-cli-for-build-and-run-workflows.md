@@ -211,3 +211,7 @@ Use the local address printed in the terminal and append `/status` to test the r
 - Use restore, build, test, run, watch, clean, and publish for different tasks.
 - Read generated files and inspect template options instead of assuming all SDKs produce identical output.
 - Publishing prepares files; hosting and deployment are separate concerns.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
