@@ -185,3 +185,7 @@ The policy includes `locale` in the cache variation so one locale does not recei
 - Memory cache is process-local; distributed caches share data across instances.
 - Include every response-affecting input in the cache key and protect user boundaries.
 - Use expiration and invalidation, and keep the durable source of truth outside the cache.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
