@@ -236,3 +236,7 @@ In a production component, inject the service, handle service errors, preserve i
 - Validate business rules and authorization on the server before saving.
 - Understand static SSR versus interactive form behavior.
 - Prevent duplicate side effects in the application, not only in the UI.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
