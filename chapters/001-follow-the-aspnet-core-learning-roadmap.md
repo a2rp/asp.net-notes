@@ -169,3 +169,7 @@ This small challenge uses route parameters and an integer constraint. It does no
 - Middleware, routing, and endpoints each have a role in processing a request.
 - Use a compatible .NET SDK and practice with disposable data.
 - Learn one layer at a time, then combine the layers in projects.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
