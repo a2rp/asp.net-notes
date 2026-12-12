@@ -213,3 +213,7 @@ The request would normally include the version it originally read so the server 
 - Use concurrency tokens to detect stale updates and choose a user-aware resolution.
 - Use database constraints to protect uniqueness and relationships under races.
 - Test concurrency behavior with the actual database provider.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
