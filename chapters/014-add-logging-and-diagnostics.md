@@ -208,3 +208,7 @@ The normal input is logged as structured data. An overflow is a client-input bou
 - Choose levels according to severity and operational use.
 - Pass exception objects to logs, but keep diagnostics out of public responses.
 - Never log secrets or unnecessary personal data.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
