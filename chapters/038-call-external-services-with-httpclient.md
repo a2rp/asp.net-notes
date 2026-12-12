@@ -222,3 +222,7 @@ Register it with `AddHttpClient<CatalogClient>` and configure a trusted base add
 - Handle status codes, malformed data, network failures, and timeouts deliberately.
 - Retry only transient failures and protect non-idempotent operations from duplicates.
 - Keep destinations and credentials trusted, and attach per-user headers per request.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
