@@ -243,3 +243,7 @@ A real application should also check for duplicate accounts, avoid revealing whe
 - Use request DTOs, field-specific errors, and stable machine-readable codes.
 - Bound body size, page sizes, collection lengths, and other resource-consuming inputs.
 - Test valid, invalid, missing, and boundary values.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
