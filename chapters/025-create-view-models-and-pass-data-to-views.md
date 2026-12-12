@@ -255,3 +255,7 @@ The details view declares `@model ProfileSummaryViewModel` and renders the displ
 - Keep display models separate from user input models when their purposes differ.
 - Use `ViewData`, `ViewBag`, and `TempData` sparingly for small presentation needs.
 - Project only the data a view needs and keep database work outside the view.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
