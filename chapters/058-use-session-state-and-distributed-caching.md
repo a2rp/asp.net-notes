@@ -193,3 +193,7 @@ For production across multiple instances, replace process-local cache registrati
 - Keep session small and non-authoritative; concurrent updates may overwrite each other.
 - Use expiration, scoped keys, and explicit invalidation for distributed cache entries.
 - Keep durable business data in a database and handle cache failures deliberately.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
