@@ -200,3 +200,7 @@ The comment marks a required setup step: select and configure the real cookie or
 - Protect endpoints explicitly or use a carefully tested fallback policy.
 - Use policies for reusable permissions and resource checks for ownership rules.
 - Never trust a client-submitted identity value for authorization.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
