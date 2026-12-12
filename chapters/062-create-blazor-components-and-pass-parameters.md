@@ -228,3 +228,7 @@ The parent can use `<ProgressCard Title="HTTP Basics" Progress="65" Selected="Op
 - Use child content for reusable containers and cascading values for shared context.
 - Use stable keys for repeated component instances.
 - Keep component responsibilities and state ownership clear.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
