@@ -217,3 +217,7 @@ Add the SQLite provider package and a `School` connection string before running 
 - Register a scoped `DbContext` using configuration.
 - Use async queries, and use no-tracking for read-only operations.
 - Use migrations for evolving schemas and protect connection credentials.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
