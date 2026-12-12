@@ -217,3 +217,7 @@ The login action is intentionally not shown as a password implementation. It mus
 - Require HTTPS, HTTP-only cookies, appropriate expiration, authorization, and antiforgery checks.
 - Restrict return destinations and plan for logout and revocation behavior.
 - Share Data Protection keys safely in multi-instance deployments.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
