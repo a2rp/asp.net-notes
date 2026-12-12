@@ -237,3 +237,7 @@ Add a form next to the task in the view:
 - Use POST plus antiforgery protection for state changes.
 - Return a not-found response for unknown identifiers.
 - Test validation, persistence, and behavior after refresh.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
