@@ -274,3 +274,7 @@ else
 - Layouts provide shared page structure, while partial views reuse smaller markup.
 - Keep complex logic and data access out of views.
 - Render untrusted values normally so Razor can encode them.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
