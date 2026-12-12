@@ -200,3 +200,7 @@ Keep the health response minimal for public access, and add any detailed health 
 - Use structured log templates with meaningful fields.
 - Choose log levels and scopes carefully, and redact sensitive data.
 - Protect log storage and health details with access controls.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
