@@ -116,3 +116,7 @@ app.MapControllers();
 - Process forwarded scheme and address early in the pipeline.
 - Configure IIS, permissions, host validation, and path base to match deployment.
 - Test behavior through the real hosting path and test that spoofed headers are rejected.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
