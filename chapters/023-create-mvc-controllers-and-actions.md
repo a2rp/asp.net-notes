@@ -286,3 +286,7 @@ Register an `ITaskService` implementation in dependency injection before running
 - Use route attributes and HTTP method attributes to define endpoints clearly.
 - Inject services and await I/O instead of embedding large operations in actions.
 - Validate form input, check authorization, and use antiforgery protection for browser posts.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
