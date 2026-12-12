@@ -214,3 +214,7 @@ Create a migration after adding these types and configuration. The application m
 - Use join entities when a relationship has its own data.
 - Load only the related data a screen needs and avoid serialization cycles.
 - Choose cascade behavior intentionally and test it against the real provider.
+
+## Further reading
+
+- [Official documentation](https://learn.microsoft.com/aspnet/core/) - consult the primary documentation for this chapter topic and current details.
